@@ -36,6 +36,26 @@ Les images sont publiées via Buffer à partir de leurs liens raw.githubusercont
   Le fondateur ne veut pas de chiffres qui donnent de faux espoirs : parler de ROI et de méthode plutôt que de promesses.
 - Ne pas répéter un sujet déjà traité : consulter et mettre à jour `historique.md`.
 
+## Directives du fondateur (décembre 2026)
+- PRIORITÉ ABSOLUE : générer des clients. Chaque semaine doit contenir au moins 2 publications orientées conversion
+  (offre, forfaits, audit gratuit, appel découverte) et chaque publication se termine par un CTA clair.
+- Niches santé : parler régulièrement (environ 1 à 2 publications par semaine) des professionnels de la santé
+  comme clientèle cible : dentistes, physiothérapeutes, chiropraticiens, ostéopathes, optométristes, cliniques
+  médicales privées, massothérapeutes, etc. Angles : pourquoi Google Ads fonctionne bien pour une clinique
+  (recherches locales à forte intention, « dentiste près de moi »), mots-clés par spécialité, prise de rendez-vous
+  en ligne, campagnes locales, saisonnalité, erreurs fréquentes des cliniques. Présenter Radigital comme spécialiste
+  de ces domaines. Rester honnête : ne pas promettre de résultats chiffrés, ne pas dire que c'est « facile ».
+  Mentionner au besoin que la publicité santé a des règles (politiques Google sur la santé, règles des ordres
+  professionnels du Québec) et que Radigital les connaît : c'est un argument d'expertise.
+- Parler des tarifs souvent : forfaits dès 250 $/mois, frais de démarrage 250 $, aucun contrat, comparaisons
+  (« moins cher qu'un employé », « le prix d'un souper au resto par semaine »), quel forfait pour qui.
+- Carte blanche créative : être original, drôle quand ça s'y prête, surprenant. Exemples de formats :
+  mèmes originaux (pas d'images ou personnages protégés par droit d'auteur), faux textos ou conversations,
+  « POV », quiz, « ceci ou cela », vrai ou faux, checklist à sauvegarder, glossaire Google Ads, « ce que le client
+  pense vs la réalité », faux reçu humoristique clairement fictif, calendrier, bingo des erreurs, etc.
+  Varier les couleurs et les mises en page en restant dans la palette Radigital (violet, orange, jaune, crème,
+  lilas, blanc ; combinaisons et dégradés autorisés). L'humour ne doit jamais rabaisser un client ou un concurrent nommé.
+
 ## Forfaits (source : outils/Radigital_Forfaits_Google_Ads.pdf)
 - Frais de démarrage uniques : 250 $. Aucun contrat, résiliable en tout temps. Compte Google Ads au nom du client.
 - Essentiel 250 $/mois : jusqu'à 2 campagnes, Search + Performance Max, GTM inclus, appels et formulaires, ajustements chaque semaine.
