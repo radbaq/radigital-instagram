@@ -21,7 +21,7 @@ Les images sont publiées via Buffer à partir de leurs liens raw.githubusercont
 - Police : Poppins. Logo : `outils/logo_light.png` (fonds foncés) et `outils/logo_dark.png` (fonds clairs).
 - Varier les thèmes d'une publication à l'autre : dark, cream, lilac, orange (voir `outils/gen.py`).
 - Éléments décoratifs : petit personnage orange (buddy), étoiles, vagues, points, graphiques.
-- `outils/gen.py` contient le gabarit ; `outils/week1.py` est un exemple complet d'une semaine.
+- `outils/gen.py` contient des éléments réutilisables (star, buddy, squiggle, dots) ; `outils/week1.py` est l'ancien style (à limiter) et `outils/week2.py` montre la direction signature.
   Rendu : weasyprint (pip install weasyprint --break-system-packages) puis pdftoppm -r 96.
   Toujours vérifier visuellement chaque image (texte coupé, chevauchements) avant de publier.
 
@@ -55,6 +55,33 @@ Les images sont publiées via Buffer à partir de leurs liens raw.githubusercont
   pense vs la réalité », faux reçu humoristique clairement fictif, calendrier, bingo des erreurs, etc.
   Varier les couleurs et les mises en page en restant dans la palette Radigital (violet, orange, jaune, crème,
   lilas, blanc ; combinaisons et dégradés autorisés). L'humour ne doit jamais rabaisser un client ou un concurrent nommé.
+
+## Direction créative « signature Radigital » (décembre 2026, prioritaire)
+Le fondateur veut être DIFFÉRENT des autres agences (des concurrents publient des visuels qui se ressemblent tous).
+Le gabarit de `outils/week1.py` (logo en haut, pastille, gros titre, cartes) est maintenant le style À ÉVITER par défaut :
+au plus 1 publication par semaine peut lui ressembler. Prendre des risques créatifs.
+- Chaque semaine : au moins 3 formats différents les uns des autres, et au moins 1 format jamais utilisé
+  (vérifier `historique.md`, qui note le format de chaque publication).
+- Formats « objet réel » qui arrêtent le défilement : écran verrouillé avec notifications, conversation texto,
+  reçu de caisse, lettre manuscrite, post-it, billet, une de journal, fiche de bulletin, page de résultats Google,
+  fenêtre d'erreur rétro, ticket de stationnement, menu de restaurant, prévisions météo, affiche de film,
+  carte de bingo, test de vue (optométriste), ordonnance humoristique, etc. Exemples dans `outils/week2.py`.
+- Analogies locales et québécoises : hiver, déneigement, nids-de-poule, cônes orange (couleur de la marque !),
+  1er juillet, cabane à sucre, Canadiens, STM, poutine, expressions d'ici. Ton drôle mais professionnel.
+- Typographie : Poppins (base), Anton (titres-chocs), Caveat (manuscrit), Space Mono (reçus, tickets).
+  Polices dans `outils/fonts/` : `mkdir -p ~/.fonts && cp outils/fonts/*.ttf ~/.fonts/ && fc-cache -f`.
+- Palette : violet, orange, jaune, crème, lilas, blanc ; oser les aplats orange plein, le jaune dominant,
+  les dégradés, les fonds texturés (neige, papier ligné), les objets inclinés et les ombres.
+- Personnages : la mascotte orange (buddy) peut revenir, mais ne jamais présenter une personne fictive
+  comme un vrai client. Les mises en scène humoristiques doivent être clairement fictives.
+
+## Calendrier saisonnier (adapter les sujets à la semaine)
+- Déc. : temps des fêtes, assurances dentaires/santé à utiliser avant le 31, bilan de l'année, Boxing Day.
+- Janv. : résolutions, renouvellement des régimes d'assurance, planification annuelle, froid extrême.
+- Févr. : Saint-Valentin, relâche (fin févr./début mars). Mars-avr. : cabane à sucre, impôts, printemps, pneus d'été.
+- Mai-juin : paysagement, rénovation, fête des Mères/Pères, fin des classes. Juill. : 1er juillet (déménagements), vacances de la construction.
+- Août-sept. : rentrée scolaire, retour au bureau. Oct. : Halloween. Nov. : Black Friday, Movember, préparation des fêtes.
+- Toujours relier la saison à un conseil Google Ads concret et à un CTA.
 
 ## Forfaits (source : outils/Radigital_Forfaits_Google_Ads.pdf)
 - Frais de démarrage uniques : 250 $. Aucun contrat, résiliable en tout temps. Compte Google Ads au nom du client.
