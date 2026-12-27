@@ -20,3 +20,10 @@
 - Mer 23 déc : FORMAT menu de restaurant « Table d'hôte Google Ads » (forfaits : démarrage 250 $, Essentiel 250, Croissance 499, Performance 599, aucun contrat ; « un souper au resto par semaine »). Fond violet. CTA « MENU ».
 - Jeu 24 déc : FORMAT carrousel 6 slides vrai ou faux santé (politiques santé et ordres professionnels, mots-clés par service, intention « près de moi », clic ≠ patient / suivi des conversions). Jaune/crème/violet. CTA « PATIENTS ».
 - Ven 25 déc : FORMAT prévisions météo 2027 (janv. ensoleillé, févr. doux, mars rafales, alerte verglas campagnes non retouchées) + Joyeux Noël. Dégradé violet-orange. CTA appel découverte « 2027 ».
+
+## Semaine du 2026-12-28 (dossier 2026-12-28/) — script outils/week4.py
+- Lun 28 déc : FORMAT carrousel 6 slides bulletin scolaire « Votre Google Ads passe-t-il son année ? » (auto-évaluation A/C/E : suivi des conversions, mots-clés et termes de recherche, annonces et éléments, page de destination). Jaune/crème/lilas/violet. CTA audit gratuit « BULLETIN ».
+- Mar 29 déc : FORMAT tableau de post-its manuscrits « Mes résolutions Google Ads 2027 » (appels vs clics, termes de recherche, ciblage géographique, relâche, une page par service, déléguer). Fond orange. CTA « RÉSOLUTION » (appel/plan 2027 gratuit).
+- Mer 30 déc : FORMAT ordonnance humoristique non médicale pour cliniques (santé : régimes d'assurance de janvier, campagne locale, groupe d'annonces par service, prise de RDV en ligne, suivi des appels, politiques santé et ordres professionnels). Fond violet. CTA « ORDONNANCE ».
+- Jeu 31 déc : FORMAT carrousel 7 slides « Ceci ou cela » (employé vs 250 $/mois, contrat vs aucun contrat, compte de l'agence vs à votre nom, lancer et oublier vs ajustements hebdo) + quel forfait pour qui (Essentiel, Croissance, Performance, démarrage 250 $). Violet/crème/orange/lilas. CTA appel découverte « FORFAIT ».
+- Ven 1er janv : FORMAT une de journal fictif « Le Quotidien des PME » (Bonne année 2027, 4 questions pour un plan Google Ads annuel, petite annonce dès 250 $/mois). Fond violet. CTA appel gratuit « PLAN ».
